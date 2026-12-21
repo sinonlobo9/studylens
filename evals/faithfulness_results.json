@@ -1,0 +1,312 @@
+{
+  "mean_faithfulness": 0.0,
+  "answers_with_invalid_citations": 1,
+  "uncited_sentences": 56,
+  "questions": [
+    {
+      "question": "What does RuBisCO do?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 5,
+      "unsupported": [],
+      "uncited": [
+        "RuBisCO fixes carbon dioxide onto a five-carbon sugar called RuBP.",
+        "RuBisCO is an enzyme that fixes carbon dioxide onto a five-carbon sugar called RuBP.",
+        "It is a crucial step in the Calvin cycle, also known as the light-independent reactions.",
+        "The enzyme denatures and loses its activity above an optimum temperature.",
+        "No short example is provided in the context."
+      ]
+    },
+    {
+      "question": "Where does the Calvin cycle take place?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 1,
+      "unsupported": [],
+      "uncited": [
+        "The Calvin cycle takes place in the stroma of the chloroplast."
+      ]
+    },
+    {
+      "question": "What is photolysis?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 1,
+      "unsupported": [],
+      "uncited": [
+        "Water molecules are split in a process called photolysis, releasing oxygen."
+      ]
+    },
+    {
+      "question": "How much ATP does the electron transport chain produce?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 3,
+      "unsupported": [],
+      "uncited": [
+        "Based on the provided context, I can answer the question as follows:",
+        "Key Points:** The electron transport chain produces most of the ATP, about 34 molecules per glucose molecule, and needs oxygen as the final electron acceptor.",
+        "No example needed, as the answer is directly stated in the context."
+      ]
+    },
+    {
+      "question": "What is L1 regularization also called?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 1,
+      "unsupported": [],
+      "uncited": [
+        "The answer is: 1) L1 regularization is also called Lasso."
+      ]
+    },
+    {
+      "question": "What is a CNN?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 1,
+      "unsupported": [],
+      "uncited": [
+        "A CNN is a type of neural network that is specifically designed for image classification tasks."
+      ]
+    },
+    {
+      "question": "What is the load factor of a hash table?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 1,
+      "unsupported": [],
+      "uncited": [
+        "The load factor of a hash table is not mentioned in the provided context."
+      ]
+    },
+    {
+      "question": "What is an AVL tree?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 1,
+      "unsupported": [],
+      "uncited": [
+        "AVL tree is a self-balancing binary search tree data structure."
+      ]
+    },
+    {
+      "question": "Is a stack LIFO or FIFO?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 2,
+      "unsupported": [],
+      "uncited": [
+        "The answer is: 1) LIFO.",
+        "Explanation: A stack is last-in, first-out (LIFO), meaning the most recently added item is removed first."
+      ]
+    },
+    {
+      "question": "What is the worst case of quicksort?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 1,
+      "unsupported": [],
+      "uncited": [
+        "The worst-case scenario for quicksort is O(n\u00b2) when the pivots are chosen badly."
+      ]
+    },
+    {
+      "question": "What is SGD?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 2,
+      "unsupported": [],
+      "uncited": [
+        "Since SGD is not mentioned in the provided contexts, I will suggest what to upload or ask:",
+        "Please upload the relevant context or section where SGD is mentioned, or ask what SGD stands for in the context of machine learning or another relevant field."
+      ]
+    },
+    {
+      "question": "What does fermentation regenerate?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 3,
+      "unsupported": [],
+      "uncited": [
+        "The answer is not explicitly stated in the provided context.",
+        "However, based on the information about fermentation, I can suggest that it might be related to the regeneration of NAD+ in the context of cellular respiration.",
+        "If you could provide more context or upload the relevant section, I'd be happy to help further."
+      ]
+    },
+    {
+      "question": "How do plants turn sunlight into food?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 9,
+      "unsupported": [],
+      "uncited": [
+        "To answer the question: How do plants turn sunlight into food?",
+        "Direct answer:** Plants turn sunlight into food through the process of photosynthesis.",
+        "Photosynthesis occurs in chloroplasts of plant cells and algae.",
+        "The overall reaction uses carbon dioxide and water and releases oxygen as a by-product.",
+        "The light-dependent reactions capture light energy and store it in ATP and NADPH.",
+        "The Calvin cycle uses ATP and NADPH to produce glucose from carbon dioxide.",
+        "Example:** Consider a plant leaf with chlorophyll molecules.",
+        "When sunlight hits the leaf, the chlorophyll molecules absorb the light energy and transfer it to the thylakoid membranes, where it is stored in ATP and NADPH.",
+        "The Calvin cycle then uses this energy to convert carbon dioxide into glucose, which the plant uses as food."
+      ]
+    },
+    {
+      "question": "Why are leaves green?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 3,
+      "unsupported": [],
+      "uncited": [
+        "Since the question \"Why are leaves green?\" is not directly answered in the provided context, I will not provide a direct answer.",
+        "However, I can suggest that the answer might be related to the fact that chlorophyll, a green pigment, absorbs mostly red and blue light and reflects green light, which is why leaves look green.",
+        "If you'd like to provide more context or clarify the question, I'd be happy to help."
+      ]
+    },
+    {
+      "question": "Why does plant growth slow down when it gets too hot?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 1,
+      "unsupported": [],
+      "uncited": [
+        "The rate of photosynthesis falls sharply when the temperature exceeds the optimum temperature because enzymes such as RuBisCO denature, which limits the cycle's ability to produce G3P and ultimately glucose."
+      ]
+    },
+    {
+      "question": "What happens in our muscles when we run out of air during exercise?",
+      "grounded": true,
+      "score": 0.0,
+      "n_cited": 1,
+      "n_uncited": 6,
+      "unsupported": [
+        {
+          "claim": "However, I can suggest that the relevant section might be [source: biology_energy.md#1], which talks about the light-dependent reactions and the Calvin cycle.",
+          "sources": [
+            "biology_energy.md#1"
+          ],
+          "supported": false,
+          "reason": "Temperature is not mentioned as a limiting factor in the Calvin cycle."
+        }
+      ],
+      "uncited": [
+        "I can only answer based on the provided context.",
+        "The context does not mention what happens in muscles when we run out of air during exercise.",
+        "The provided sections are about cellular respiration, regularization, gradient descent, stacks and queues, sorting, photosynthesis, and the Calvin cycle.",
+        "It mentions that water molecules are split in a process called photolysis, releasing oxygen.",
+        "But this is not directly related to muscles or exercise.",
+        "If you could provide more context or clarify what you are looking for, I'd be happy to try and help."
+      ]
+    },
+    {
+      "question": "How can I tell my model is memorizing instead of learning?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 4,
+      "unsupported": [],
+      "uncited": [
+        "To determine if your model is memorizing instead of learning, look for the following warning signs:",
+        "A low training error combined with a high validation error.",
+        "The model is able to generalize well to new, unseen data.",
+        "This is described in the context as a warning sign of overfitting, where the model is memorizing the training data and performs poorly on new data."
+      ]
+    },
+    {
+      "question": "Which technique makes some input features get ignored completely?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 1,
+      "unsupported": [],
+      "uncited": [
+        "L1 regularization (also called lasso) can drive some weights exactly to zero, which performs feature selection."
+      ]
+    },
+    {
+      "question": "What goes wrong if the step size during training is too big?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 1,
+      "unsupported": [],
+      "uncited": [
+        "Training diverges."
+      ]
+    },
+    {
+      "question": "Which numbers should I report when one class is much rarer than the other?",
+      "grounded": false,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 2,
+      "unsupported": [],
+      "uncited": [
+        "I couldn't find this in your uploaded material, so I won't guess.",
+        "Try rephrasing, or upload notes that cover the topic."
+      ]
+    },
+    {
+      "question": "Why is jumping to a position in a list of contiguous memory instant?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 2,
+      "unsupported": [],
+      "uncited": [
+        "I can't answer that.",
+        "The context does not mention why jumping to a position in a list of contiguous memory is instant."
+      ]
+    },
+    {
+      "question": "What happens when two different keys map to the same slot?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 2,
+      "unsupported": [],
+      "uncited": [
+        "Since the question is about what happens when two different keys map to the same slot, I will answer based on the context of hash tables.",
+        "Answer: 1) When two different keys map to the same slot in a hash table, it is called a collision."
+      ]
+    },
+    {
+      "question": "Which structure works like people waiting in line?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 1,
+      "unsupported": [],
+      "uncited": [
+        "The structure that works like people waiting in line is a queue."
+      ]
+    },
+    {
+      "question": "Which sorting method is guaranteed to stay fast no matter the input?",
+      "grounded": true,
+      "score": null,
+      "n_cited": 0,
+      "n_uncited": 2,
+      "unsupported": [],
+      "uncited": [
+        "Based on the provided context, I can see that the sorting method that is guaranteed to stay fast no matter the input is:",
+        "This is because merge sort divides the list in half, sorts each half, and merges them, running in O(n log n) time in every case, regardless of the input size."
+      ]
+    }
+  ]
+}

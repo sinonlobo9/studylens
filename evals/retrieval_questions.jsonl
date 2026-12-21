@@ -1,0 +1,24 @@
+{"question": "What does RuBisCO do?", "snippet": "RuBisCO fixes carbon dioxide onto a five-carbon sugar", "kind": "keyword"}
+{"question": "Where does the Calvin cycle take place?", "snippet": "takes place in the stroma", "kind": "keyword"}
+{"question": "What is photolysis?", "snippet": "split in a process called photolysis", "kind": "keyword"}
+{"question": "How much ATP does the electron transport chain produce?", "snippet": "about 34 molecules per glucose", "kind": "keyword"}
+{"question": "What is L1 regularization also called?", "snippet": "L1 regularization, or lasso", "kind": "keyword"}
+{"question": "What is a CNN?", "snippet": "slides small learned filters across an image", "kind": "keyword"}
+{"question": "What is the load factor of a hash table?", "snippet": "The load factor is the number of stored items divided by the number of buckets", "kind": "keyword"}
+{"question": "What is an AVL tree?", "snippet": "AVL trees and red-black trees keep the height logarithmic", "kind": "keyword"}
+{"question": "Is a stack LIFO or FIFO?", "snippet": "A stack is last-in, first-out (LIFO)", "kind": "keyword"}
+{"question": "What is the worst case of quicksort?", "snippet": "worst case of O(n²)", "kind": "keyword"}
+{"question": "What is SGD?", "snippet": "Stochastic gradient descent estimates the gradient from a small random mini-batch", "kind": "keyword"}
+{"question": "What does fermentation regenerate?", "snippet": "regenerate NAD+", "kind": "keyword"}
+{"question": "How do plants turn sunlight into food?", "snippet": "Photosynthesis converts light energy into chemical energy stored in glucose", "kind": "paraphrase"}
+{"question": "Why are leaves green?", "snippet": "reflects green light", "kind": "paraphrase"}
+{"question": "Why does plant growth slow down when it gets too hot?", "snippet": "enzymes such as RuBisCO denature and the rate falls sharply", "kind": "paraphrase"}
+{"question": "What happens in our muscles when we run out of air during exercise?", "snippet": "Muscle cells produce lactic acid", "kind": "paraphrase"}
+{"question": "How can I tell my model is memorizing instead of learning?", "snippet": "low training error combined with a high validation error", "kind": "paraphrase"}
+{"question": "Which technique makes some input features get ignored completely?", "snippet": "can drive some weights exactly to zero, which performs feature selection", "kind": "paraphrase"}
+{"question": "What goes wrong if the step size during training is too big?", "snippet": "if it is too large training diverges", "kind": "paraphrase"}
+{"question": "Which numbers should I report when one class is much rarer than the other?", "snippet": "precision, recall and the F1 score are more informative than accuracy", "kind": "paraphrase"}
+{"question": "Why is jumping to a position in a list of contiguous memory instant?", "snippet": "reading the element at any index takes O(1) time", "kind": "paraphrase"}
+{"question": "What happens when two different keys map to the same slot?", "snippet": "it is called a collision", "kind": "paraphrase"}
+{"question": "Which structure works like people waiting in line?", "snippet": "A queue is first-in, first-out (FIFO)", "kind": "paraphrase"}
+{"question": "Which sorting method is guaranteed to stay fast no matter the input?", "snippet": "running in O(n log n) time in every case", "kind": "paraphrase"}

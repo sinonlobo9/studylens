@@ -1,0 +1,27 @@
+{
+  "note": "BM25 only, computed offline. Dense and hybrid need the sentence-transformers model: run make eval-retrieval.",
+  "_setup": {
+    "chunks": 33,
+    "chunk_size": 300,
+    "k": 3,
+    "questions": 24,
+    "embedding_model": "hashing"
+  },
+  "bm25": {
+    "hit@3": 0.792,
+    "mrr": 0.681,
+    "n": 24,
+    "by_kind": {
+      "keyword": {
+        "hit@3": 0.917,
+        "mrr": 0.833,
+        "n": 12
+      },
+      "paraphrase": {
+        "hit@3": 0.667,
+        "mrr": 0.528,
+        "n": 12
+      }
+    }
+  }
+}

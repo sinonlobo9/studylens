@@ -1,0 +1,60 @@
+{
+  "_setup": {
+    "chunks": 33,
+    "chunk_size": 300,
+    "k": 3,
+    "questions": 24,
+    "embedding_model": "default"
+  },
+  "bm25": {
+    "hit@3": 0.792,
+    "mrr": 0.681,
+    "n": 24,
+    "by_kind": {
+      "keyword": {
+        "hit@3": 0.917,
+        "mrr": 0.833,
+        "n": 12
+      },
+      "paraphrase": {
+        "hit@3": 0.667,
+        "mrr": 0.528,
+        "n": 12
+      }
+    }
+  },
+  "dense": {
+    "hit@3": 0.958,
+    "mrr": 0.917,
+    "n": 24,
+    "by_kind": {
+      "keyword": {
+        "hit@3": 1.0,
+        "mrr": 0.917,
+        "n": 12
+      },
+      "paraphrase": {
+        "hit@3": 0.917,
+        "mrr": 0.917,
+        "n": 12
+      }
+    }
+  },
+  "hybrid": {
+    "hit@3": 0.958,
+    "mrr": 0.91,
+    "n": 24,
+    "by_kind": {
+      "keyword": {
+        "hit@3": 1.0,
+        "mrr": 0.958,
+        "n": 12
+      },
+      "paraphrase": {
+        "hit@3": 0.917,
+        "mrr": 0.861,
+        "n": 12
+      }
+    }
+  }
+}
